@@ -1,3 +1,4 @@
 - Compa-ratio and anchor point
 - Index matching for salary increase
 - Budget analysis
+- Goal Seek
